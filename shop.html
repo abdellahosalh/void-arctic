@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Designs — Void Arctic</title>
+  <meta name="description" content="Browse all 100+ original dark art designs from Void Arctic. T-shirts, hoodies, mugs, posters and more. Shop now." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span>🔥 FREE SHIPPING on orders over $50 &nbsp;|&nbsp; Use code <strong>VOIDARCTIC15</strong> for 15% off your first order</span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">VOID<span>ARCTIC</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="shop.html" class="active-page">Shop</a></li>
+        <li><a href="about.html">Our Art</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="shop.html" class="nav-cta">Shop Now</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="section-tag">100+ DESIGNS</div>
+      <h1>Shop All <span class="gradient-text">Products</span></h1>
+      <p>Original dark art printed on premium products. New designs added weekly.</p>
+    </div>
+  </section>
+
+  <!-- SHOP MAIN -->
+  <section class="shop-main">
+    <div class="container">
+
+      <!-- FILTER BAR -->
+      <div class="filter-bar">
+        <div class="filter-left">
+          <button class="filter-btn active" id="filter-all" data-filter="all">All</button>
+          <button class="filter-btn" id="filter-tshirt" data-filter="tshirt">T-Shirts</button>
+          <button class="filter-btn" id="filter-hoodie" data-filter="hoodie">Hoodies</button>
+          <button class="filter-btn" id="filter-mug" data-filter="mug">Mugs</button>
+          <button class="filter-btn" id="filter-poster" data-filter="poster">Posters</button>
+          <button class="filter-btn" id="filter-phone" data-filter="phone">Phone Cases</button>
+        </div>
+        <div class="filter-right">
+          <span class="results-count" id="results-count">Showing 8 products</span>
+          <select class="sort-select" id="sort-select">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- PRODUCTS GRID -->
+      <div class="shop-grid" id="shop-grid">
+
+        <div class="product-card" data-category="tshirt hoodie mug" id="sp-dragon">
+          <div class="product-badge">BEST SELLER</div>
+          <div class="product-img-wrap">
+            <img src="../uploaded_media_0_1774550230652.png" alt="Eastern Dragon Design" class="product-design" />
+            <div class="product-overlay">
+              <a href="https://printify.com" target="_blank" class="btn btn-primary btn-sm" id="buy-dragon-shop">Buy Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · HOODIE · MUG</div>
+            <h3>Eastern Dragon</h3>
+            <div class="product-prices">
+              <span class="price-current">From $29.99</span>
+              <span class="price-old">$44.99</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot black active"></span>
+              <span class="color-dot white"></span>
+              <span class="color-dot navy"></span>
+            </div>
+            <div class="product-urgency">⚡ Only 8 left</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tshirt hoodie poster" id="sp-cobra">
+          <div class="product-badge new">NEW</div>
+          <div class="product-img-wrap">
+            <img src="../uploaded_media_3_1774550230652.jpg" alt="Cobra Strike Design" class="product-design" />
+            <div class="product-overlay">
+              <a href="https://printify.com" target="_blank" class="btn btn-primary btn-sm" id="buy-cobra-shop">Buy Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · HOODIE · POSTER</div>
+            <h3>Cobra Strike</h3>
+            <div class="product-prices">
+              <span class="price-current">From $29.99</span>
+              <span class="price-old">$44.99</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot black active"></span>
+              <span class="color-dot charcoal"></span>
+            </div>
+            <div class="product-urgency">🔥 12 sold this week</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tshirt hoodie mug" id="sp-croc">
+          <div class="product-img-wrap">
+            <img src="../uploaded_media_1_1774550230652.png" alt="Swamp King Design" class="product-design" />
+            <div class="product-overlay">
+              <a href="https://printify.com" target="_blank" class="btn btn-primary btn-sm" id="buy-croc-shop">Buy Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · HOODIE · MUG</div>
+            <h3>Swamp King</h3>
+            <div class="product-prices">
+              <span class="price-current">From $27.99</span>
+              <span class="price-old">$42.99</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot black active"></span>
+              <span class="color-dot olive"></span>
+              <span class="color-dot brown"></span>
+            </div>
+            <div class="product-urgency">⭐ 4.8 stars · 34 reviews</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tshirt hoodie phone" id="sp-warrior">
+          <div class="product-badge limited">LIMITED</div>
+          <div class="product-img-wrap">
+            <img src="../uploaded_media_2_1774550230652.jpg" alt="Last Warrior Design" class="product-design dark" />
+            <div class="product-overlay">
+              <a href="https://printify.com" target="_blank" class="btn btn-primary btn-sm" id="buy-warrior-shop">Buy Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · HOODIE · PHONE CASE</div>
+            <h3>The Last Warrior</h3>
+            <div class="product-prices">
+              <span class="price-current">From $32.99</span>
+              <span class="price-old">$49.99</span>
+            </div>
+            <div class="product-colors">
+              <span class="color-dot black active"></span>
+            </div>
+            <div class="product-urgency">🏆 Limited — 5 left</div>
+          </div>
+        </div>
+
+        <!-- Placeholder cards for the rest of your 100 designs -->
+        <div class="product-card placeholder-card" data-category="tshirt" id="sp-placeholder-1">
+          <div class="product-img-wrap placeholder-img">
+            <div class="placeholder-icon">🎨</div>
+            <p>Your Design #5</p>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · HOODIE</div>
+            <h3>Coming Soon</h3>
+            <div class="product-prices"><span class="price-current">From $24.99</span></div>
+          </div>
+        </div>
+
+        <div class="product-card placeholder-card" data-category="mug poster" id="sp-placeholder-2">
+          <div class="product-img-wrap placeholder-img">
+            <div class="placeholder-icon">🎨</div>
+            <p>Your Design #6</p>
+          </div>
+          <div class="product-info">
+            <div class="product-category">MUG · POSTER</div>
+            <h3>Coming Soon</h3>
+            <div class="product-prices"><span class="price-current">From $14.99</span></div>
+          </div>
+        </div>
+
+        <div class="product-card placeholder-card" data-category="hoodie phone" id="sp-placeholder-3">
+          <div class="product-img-wrap placeholder-img">
+            <div class="placeholder-icon">🎨</div>
+            <p>Your Design #7</p>
+          </div>
+          <div class="product-info">
+            <div class="product-category">HOODIE · PHONE CASE</div>
+            <h3>Coming Soon</h3>
+            <div class="product-prices"><span class="price-current">From $44.99</span></div>
+          </div>
+        </div>
+
+        <div class="product-card placeholder-card" data-category="tshirt poster" id="sp-placeholder-4">
+          <div class="product-img-wrap placeholder-img">
+            <div class="placeholder-icon">🎨</div>
+            <p>Your Design #8</p>
+          </div>
+          <div class="product-info">
+            <div class="product-category">T-SHIRT · POSTER</div>
+            <h3>Coming Soon</h3>
+            <div class="product-prices"><span class="price-current">From $27.99</span></div>
+          </div>
+        </div>
+
+      </div><!-- end shop-grid -->
+
+      <!-- LOAD MORE -->
+      <div class="load-more-wrap">
+        <p class="load-more-info">Showing 8 of 100+ designs. More dropping soon.</p>
+        <a href="https://printify.com" target="_blank" class="btn btn-outline" id="view-on-printify">View Full Store on Printify →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCT TYPES STRIP -->
+  <section class="product-types" style="padding: 60px 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 40px;">
+        <div class="section-tag">AVAILABLE ON</div>
+        <h2>Every Design Fits Any Product</h2>
+      </div>
+      <div class="types-grid">
+        <div class="type-card" id="type-shop-tshirt"><div class="type-icon">👕</div><h4>T-Shirts</h4><p>Unisex premium cotton</p><span>From $24.99</span></div>
+        <div class="type-card" id="type-shop-hoodie"><div class="type-icon">🧥</div><h4>Hoodies</h4><p>Heavy blend streetwear</p><span>From $44.99</span></div>
+        <div class="type-card" id="type-shop-mug"><div class="type-icon">☕</div><h4>Mugs</h4><p>11oz & 15oz ceramic</p><span>From $14.99</span></div>
+        <div class="type-card" id="type-shop-poster"><div class="type-icon">🖼️</div><h4>Posters</h4><p>Gallery-quality print</p><span>From $12.99</span></div>
+        <div class="type-card" id="type-shop-phone"><div class="type-icon">📱</div><h4>Phone Cases</h4><p>All major models</p><span>From $19.99</span></div>
+        <div class="type-card" id="type-shop-bag"><div class="type-icon">🎒</div><h4>Tote Bags</h4><p>Durable canvas print</p><span>From $17.99</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VOID<span>ARCTIC</span></a>
+          <p>Bold original art on premium products. Wear your wild side.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">📸 Instagram</a>
+            <a href="#" class="social-link">🎵 TikTok</a>
+            <a href="#" class="social-link">📌 Pinterest</a>
+          </div>
+        </div>
+        <div class="footer-links"><h5>Shop</h5><ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="https://printify.com" target="_blank">Full Store</a></li>
+        </ul></div>
+        <div class="footer-links"><h5>Info</h5><ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">FAQ</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul></div>
+        <div class="footer-links"><h5>Connect</h5><ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="index.html#newsletter">Newsletter</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Void Arctic. All rights reserved. | Powered by Printify</p>
+        <div class="trust-badges">
+          <span>🔒 Secure Checkout</span>
+          <span>💳 All Cards Accepted</span>
+          <span>🚚 Global Shipping</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://printify.com" target="_blank" class="float-cart" id="float-cart-shop">🛒 <span>Shop Now</span></a>
+
+  <script src="script.js"></script>
+  <script>
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#shop-grid .product-card');
+    const countEl = document.getElementById('results-count');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        let visible = 0;
+        cards.forEach(card => {
+          const cats = card.dataset.category || '';
+          const show = filter === 'all' || cats.includes(filter);
+          card.style.display = show ? 'block' : 'none';
+          if (show) visible++;
+        });
+        countEl.textContent = `Showing ${visible} products`;
+      });
+    });
+  </script>
+</body>
+</html>

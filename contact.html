@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & FAQ — Void Arctic</title>
+  <meta name="description" content="Contact Void Arctic. Get answers about shipping, returns, sizing, and how Printify printing works." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    <span>💬 Questions? We reply within 24 hours &nbsp;|&nbsp; <strong>VOIDARCTIC15</strong> = 15% off your first order</span>
+  </div>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">VOID<span>ARCTIC</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Our Art</a></li>
+        <li><a href="contact.html" class="active-page">Contact</a></li>
+        <li><a href="shop.html" class="nav-cta">Shop Now</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="section-tag">GET IN TOUCH</div>
+      <h1>Contact <span class="gradient-text">& FAQ</span></h1>
+      <p>We're here to help. Find answers below or send us a message.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT + FAQ -->
+  <section class="contact-main">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-wrap">
+          <h2>Send Us a Message</h2>
+          <p class="contact-sub">We reply within 24 hours — usually much faster.</p>
+          <form class="contact-form" id="contact-form" onsubmit="handleContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" placeholder="John Doe" required class="email-input" />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="you@email.com" required class="email-input" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <select id="contact-subject" class="email-input select-input">
+                <option value="">Select a topic…</option>
+                <option value="order">Order Status</option>
+                <option value="shipping">Shipping Question</option>
+                <option value="returns">Returns & Refunds</option>
+                <option value="design">Design / Custom Order</option>
+                <option value="wholesale">Wholesale Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Tell us what's on your mind…" required class="email-input textarea-input" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="contact-submit" style="width:100%;">Send Message →</button>
+          </form>
+          <div class="contact-success" id="contact-success" style="display:none;">
+            <div class="success-icon">✅</div>
+            <h4>Message Sent!</h4>
+            <p>We'll get back to you within 24 hours. In the meantime, check out the shop!</p>
+            <a href="shop.html" class="btn btn-primary" style="margin-top:16px;">Browse the Store</a>
+          </div>
+
+          <div class="contact-info-cards">
+            <div class="info-card" id="info-email">
+              <div class="info-icon">📧</div>
+              <div>
+                <h5>Email</h5>
+                <p>hello@voidarctic.com</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-time">
+              <div class="info-icon">⏱️</div>
+              <div>
+                <h5>Response Time</h5>
+                <p>Within 24 hours</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-social">
+              <div class="info-icon">📱</div>
+              <div>
+                <h5>Social</h5>
+                <p>@voidarctic on all platforms</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-wrap">
+          <h2>Frequently Asked Questions</h2>
+          <p class="contact-sub">Quick answers to the most common questions.</p>
+
+          <div class="faq-list" id="faq-list">
+
+            <div class="faq-item" id="faq-1">
+              <button class="faq-question" onclick="toggleFaq('faq-1')">
+                <span>How does Printify printing work?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                When you place an order, it goes directly to Printify's printing network. Your item is printed fresh, just for you, on premium quality blanks. This means no stock is held — every product is made on demand. This guarantees freshness and quality every time.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-2">
+              <button class="faq-question" onclick="toggleFaq('faq-2')">
+                <span>How long does shipping take?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Production takes 2–5 business days. Shipping times vary by location:
+                <br />• USA: 3–7 business days
+                <br />• Europe: 5–10 business days
+                <br />• Rest of world: 7–15 business days
+                <br />All orders come with tracking.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-3">
+              <button class="faq-question" onclick="toggleFaq('faq-3')">
+                <span>Do you ship worldwide?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! We ship to 100+ countries worldwide. Printify has printing partners globally, which means your order is produced as close to you as possible — reducing shipping time and cost.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-4">
+              <button class="faq-question" onclick="toggleFaq('faq-4')">
+                <span>What is your return/refund policy?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Since all products are made on demand, we don't accept returns due to wrong size. However, if your product arrives damaged or with a printing defect, we will replace it or refund you at no cost. Just send us a photo of the issue within 30 days of delivery.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-5">
+              <button class="faq-question" onclick="toggleFaq('faq-5')">
+                <span>How do I use my 15% discount code?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Subscribe to our newsletter and we'll email you the code <strong>VOIDARCTIC15</strong>. Enter it at checkout on our Printify store to get 15% off your first order. The code is valid for 30 days from the date you receive it.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-6">
+              <button class="faq-question" onclick="toggleFaq('faq-6')">
+                <span>What sizes are available?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                T-shirts and hoodies are available in sizes XS through 5XL (product dependent). Full size charts are available on each product page. We recommend checking the chart before ordering since every print provider's blanks can differ slightly.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-7">
+              <button class="faq-question" onclick="toggleFaq('faq-7')">
+                <span>Can I request a custom design?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                We currently focus on our 100 original collections. For wholesale or large custom orders, please contact us via the form. We'll consider custom requests on a case-by-case basis.
+              </div>
+            </div>
+
+            <div class="faq-item" id="faq-8">
+              <button class="faq-question" onclick="toggleFaq('faq-8')">
+                <span>Is the print quality good?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Absolutely. Printify uses DTG (Direct-to-Garment) or DTF printing technology on premium blanks. Colors are vivid, prints are sharp, and quality is consistent. We only list designs on products where the quality meets our standards.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container">
+      <div class="cta-strip-inner">
+        <h2>Still Have Questions?</h2>
+        <p>Send us a message or browse the store — we're happy to help.</p>
+        <div class="cta-strip-actions">
+          <a href="shop.html" class="btn btn-primary" id="contact-cta-shop">Shop Now</a>
+          <a href="collections.html" class="btn btn-ghost" id="contact-cta-coll">View Collections</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VOID<span>ARCTIC</span></a>
+          <p>Bold original art on premium products. Wear your wild side.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">📸 Instagram</a>
+            <a href="#" class="social-link">🎵 TikTok</a>
+            <a href="#" class="social-link">📌 Pinterest</a>
+          </div>
+        </div>
+        <div class="footer-links"><h5>Shop</h5><ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="https://printify.com" target="_blank">Full Store</a></li>
+        </ul></div>
+        <div class="footer-links"><h5>Info</h5><ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">FAQ</a></li>
+          <li><a href="contact.html">Shipping</a></li>
+        </ul></div>
+        <div class="footer-links"><h5>Connect</h5><ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="index.html#newsletter">Newsletter</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Void Arctic. All rights reserved. | Powered by Printify</p>
+        <div class="trust-badges"><span>🔒 Secure</span><span>💳 All Cards</span><span>🚚 Global</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="shop.html" class="float-cart" id="float-cart-contact">🛒 <span>Shop Now</span></a>
+
+  <script src="script.js"></script>
+  <script>
+    function handleContact(e) {
+      e.preventDefault();
+      document.getElementById('contact-form').style.display = 'none';
+      document.getElementById('contact-success').style.display = 'block';
+    }
+
+    function toggleFaq(id) {
+      const item = document.getElementById(id);
+      const answer = item.querySelector('.faq-answer');
+      const icon = item.querySelector('.faq-icon');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(el => {
+        el.classList.remove('open');
+        el.querySelector('.faq-answer').style.maxHeight = '0';
+        el.querySelector('.faq-icon').textContent = '+';
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        icon.textContent = '−';
+      }
+    }
+  </script>
+</body>
+</html>
